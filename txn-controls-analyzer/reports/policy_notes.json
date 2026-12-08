@@ -1,0 +1,788 @@
+{
+  "counts": {
+    "valid": 130,
+    "invalid": 0
+  },
+  "notes": [
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04871",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04872",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04873",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04874",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04875",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04876",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04877",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04878",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04879",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04880",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04881",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04882",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04883",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04884",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04885",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04886",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04887",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04888",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04889",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04890",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04891",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04892",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04893",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04894",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04895",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04896",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04897",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04898",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04899",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "DUPLICATE_PAYMENT-TXN-04900",
+      "clause_ref": "5.1",
+      "explanation": "The vendor and invoice combination was flagged as a possible repeat payment.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04961",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04962",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04963",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04964",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04965",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04966",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04967",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04968",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04969",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04970",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04971",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04972",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04973",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04974",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04975",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04976",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04977",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04978",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04979",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04980",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04981",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04982",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04983",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04984",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04985",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04986",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04987",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04988",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04989",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04990",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04991",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04992",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04993",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04994",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04995",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04996",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04997",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04998",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-04999",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "MISSING_FIELDS-TXN-05000",
+      "clause_ref": "4.1",
+      "explanation": "The payment record is missing required invoice or approver information.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04901",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04902",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04903",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04904",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04905",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04906",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04907",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04908",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04909",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04910",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04911",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04912",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04913",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04914",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04915",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04916",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04917",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04918",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04919",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04920",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04921",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04922",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04923",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04924",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04925",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04926",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04927",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04928",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04929",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04930",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04931",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04932",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04933",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04934",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04935",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04936",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04937",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04938",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04939",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04940",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04941",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04942",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04943",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04944",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04945",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04946",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04947",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04948",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04949",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04950",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04951",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04952",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04953",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04954",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04955",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04956",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04957",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04958",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04959",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    },
+    {
+      "case_id": "THRESHOLD_SPLIT-TXN-04960",
+      "clause_ref": "6.1",
+      "explanation": "Related vendor payments may have been divided to avoid the approval limit.",
+      "confidence": 0.99
+    }
+  ]
+}

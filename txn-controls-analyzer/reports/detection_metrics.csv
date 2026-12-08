@@ -1,0 +1,4 @@
+control,planted,caught,missed,false_positives,detection_rate
+duplicate_payment,30,30,0,0,1.0
+threshold_split,60,60,0,0,1.0
+missing_fields,40,40,0,0,1.0
